@@ -1,0 +1,80 @@
+{
+    "event_type": "Immersive Lab Initiative",
+    "institution": "Devinci Higher Education TEST",
+    "logo": "logo-default.png",
+    "logo-inverse": "logo-inverse.png",
+    "index": "DIVE'25",
+    "title": "Immersive Lab",
+    "when": "2025-06-05",
+    "when_long": "",
+    "contact": "For collaborations and information: <a href='mailto:Ahmed.azough@devinci.fr'>Ahmed.azough@devinci.fr</a>",
+    "facebook": "",
+    "twitter": "https://x.com/poledevinci",
+    "linkedIn": "",
+    "youtube": "https://www.youtube.com/@DeVinciImmersiveLab",
+    "menu_events": "EVENTS",
+    "menu_speakers": 0,
+    "menu_committee": 0,
+    "menu_schedule": 0,
+    "menu_home": "HOME",
+    "menu_about": "ABOUT",
+    "menu_education": "EDUCATION",
+    "menu_research": "RESEARCH",
+    "menu_projects": "PROJECTS",
+    "menu_contact": "CONTACTS",
+    "hero_title": "Devinci Immersive LAB TEST",
+    "home_registration_title": "REGISTRATION",
+    "home_registration_text": "Secure your place in the Immersive Space showcase at the De Vinci Festival.",
+    "home_registration_btn": "ACCESS REGISTRATION DETAILS",
+    "home_association_title": "Virtual Vinci student association",
+    "home_association_tagline": "Empowering students to explore immersive technologies",
+    "home_association_summary": "The association will give curious and passionate students a dedicated place to explore, practice, and showcase immersive technologies.",
+    "home_research_title": "Vision & Immersion research group",
+    "home_research_intro": "Research focus on computer vision and immersive technologies.",
+    "home_research_contact": "Ahmed.azough@devinci.fr",
+    "home_assoc_pillar_1_title": "INCLUSIVE COMMUNITY",
+    "home_assoc_pillar_1_text": "Open to newcomers and experts alike, encouraging peer learning and mentoring.",
+    "home_assoc_pillar_2_title": "PROJECT INCUBATION",
+    "home_assoc_pillar_2_text": "Support for exploratory and applied projects that highlight immersive storytelling.",
+    "home_assoc_pillar_3_title": "FACULTY MENTOR",
+    "home_assoc_pillar_3_text": "Ahmed Azough (ESILV)",
+    "home_research_pillar_1_title": "IMMERSIVE TECHNOLOGIES",
+    "home_research_pillar_1_text": "Interaction design, ergonomics, feedback loops in XR | AR, VR, MR experiences | AI and metaverse technologies | Security, privacy, ethics | Immersive tools for health, education, training",
+    "home_research_pillar_2_title": "COMPUTER VISION",
+    "home_research_pillar_2_text": "Ceci est un test  | Ceci est un test",
+    "home_research_pillar_3_title": "DIGITAL TWINS",
+    "home_research_pillar_3_text": "Lifecycle management and interoperability | High-fidelity modelling and simulation | Data integration and real-time telemetry | Analytics dashboards | Use cases in smart cities and industry",
+    "footer_title": "Devinci Immersive Lab",
+    "footer_copyright": "Copyright © 2026 by Nicolas Travers",
+    "images": [
+        [
+            "images/_fond_rue_haute.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_pole.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_pole_2.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_rue_haute_2.png",
+            "https://devinci.fr"
+        ],
+        [
+            "images/_fond_rue_haute_3.png",
+            "https://devinci.fr"
+        ]
+    ],
+    "background_image": "light",
+    "_logo": "logo-default@2x.png",
+    "_logo-inverse": "logo-inverse@2x.png",
+    "_institution": "Devinci Higher Education TEST",
+    "_facebook": "",
+    "_twitter": "https://x.com/poledevinci",
+    "_linkedIn": "",
+    "_youtube": "",
+    "menu_sponsors": 0
+}
